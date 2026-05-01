@@ -1,0 +1,345 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Portfolio | Curated Works</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- jQuery & jQuery Mobile -->
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css"
+    />
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <style>
+      /* Global Styles */
+      body,
+      .ui-page {
+        font-family: "Times New Roman", Times, serif;
+        background-color: #ffffff !important;
+        color: #000000;
+        line-height: 1.6;
+      }
+
+      /* Typography */
+      h1,
+      h2,
+      h3 {
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+      }
+
+      h2 {
+        border-bottom: 1px solid #000;
+        display: inline-block;
+        padding-bottom: 5px;
+        font-size: 1.4em;
+      }
+
+      /* Persistent Header & Navbar */
+      .ui-header {
+        background-color: #ffffff !important;
+        border-bottom: 2px solid #000 !important;
+        padding-top: 15px;
+      }
+
+      .ui-navbar a {
+        background: #ffffff !important;
+        color: #000 !important;
+        border: none !important;
+        font-variant: small-caps;
+        letter-spacing: 1px;
+      }
+
+      .ui-navbar .ui-btn-active {
+        font-weight: bold;
+        text-decoration: underline !important;
+        box-shadow: none !important;
+      }
+
+      /* Layout */
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+
+      .row {
+        margin-bottom: 60px;
+      }
+
+      .meta-text {
+        font-style: italic;
+        color: #555;
+        font-size: 0.9em;
+        margin-bottom: 10px;
+        display: block;
+      }
+
+      /* Timeline & Services styling */
+      .timeline-item {
+        border-left: 1px solid #000;
+        padding-left: 20px;
+        margin-bottom: 30px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 60px 0;
+        font-size: 0.8em;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
+
+      /* Remove default JQM button styles */
+      .ui-btn {
+        box-shadow: none !important;
+        border: none !important;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ABOUT PAGE -->
+    <div data-role="page" id="about">
+      <div data-role="header" data-position="fixed" data-tap-toggle="false">
+        <h1>Executive Profile</h1>
+        <div data-role="navbar">
+          <ul>
+            <li><a href="#about" class="ui-btn-active">Profile</a></li>
+            <li><a href="#projects">Works</a></li>
+            <li><a href="#skills">Expertise</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#trial">Trial</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <h2>The Philosophy</h2>
+          <p>
+            In an era of digital noise, I advocate for
+            <strong>subtraction over addition</strong>. My work is rooted in the
+            belief that software should be as enduring as Roman
+            architecture—built on solid foundations, functional in purpose, and
+            elegant in its simplicity.
+          </p>
+          <p>
+            With over half a decade of experience in the tech ecosystem, I
+            bridge the gap between complex backend logic and human-centric
+            interface design.
+          </p>
+        </div>
+
+        <div class="row">
+          <h2>Professional Timeline</h2>
+          <div class="timeline-item">
+            <span class="meta-text">2022 — Present</span>
+            <strong>Lead Systems Architect</strong>
+            <p>
+              Overseeing the migration of legacy infrastructures to serverless
+              AWS environments, reducing latency by 40% across core user
+              applications.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="meta-text">2019 — 2022</span>
+            <strong>Full Stack Developer</strong>
+            <p>
+              Specialized in React and Node.js deployments for high-traffic
+              e-commerce platforms, focusing on accessibility and performance
+              optimization.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECTS PAGE -->
+    <div data-role="page" id="projects">
+      <div data-role="header" data-position="fixed" data-tap-toggle="false">
+        <h1>Selected Works</h1>
+        <div data-role="navbar">
+          <ul>
+            <li><a href="#about">Profile</a></li>
+            <li><a href="#projects" class="ui-btn-active">Works</a></li>
+            <li><a href="#skills">Expertise</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <span class="meta-text">Case Study 01 / Web Application</span>
+          <h3>MealSphere Ecosystem</h3>
+          <p>
+            A comprehensive solution for sustainable eating. The platform
+            analyzes regional supply chains to suggest recipes based on
+            carbon-footprint and local availability. Built with a heavy emphasis
+            on data visualization using D3.js and a robust MongoDB backend.
+          </p>
+        </div>
+
+        <div class="row">
+          <span class="meta-text">Case Study 02 / Security Architecture</span>
+          <h3>Sentinel Risk Detection</h3>
+          <p>
+            Developed for financial institutions, Sentinel uses machine learning
+            to identify fraudulent patterns in real-time. My role focused on the
+            development of the dashboard interface, translating complex risk
+            scores into actionable insights for human operators.
+          </p>
+        </div>
+
+        <div class="row">
+          <span class="meta-text">Case Study 03 / Brand Identity</span>
+          <h3>Aethelgard Digital</h3>
+          <p>
+            A minimalist headless CMS deployment designed for luxury brands. By
+            stripping away the bloat of traditional builders, we achieved
+            lighthouse scores of 100/100, ensuring a premium user experience
+            across all devices.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SKILLS PAGE -->
+    <div data-role="page" id="skills">
+      <div data-role="header" data-position="fixed" data-tap-toggle="false">
+        <h1>Core Expertise</h1>
+        <div data-role="navbar">
+          <ul>
+            <li><a href="#about">Profile</a></li>
+            <li><a href="#projects">Works</a></li>
+            <li><a href="#skills" class="ui-btn-active">Expertise</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <h2>Technical Stack</h2>
+          <p>
+            My toolkit is curated to ensure scalability and maintainability.
+          </p>
+          <ul data-role="listview" data-inset="false">
+            <li>
+              <strong>Languages:</strong> JavaScript (ESNext), TypeScript,
+              Python, SQL.
+            </li>
+            <li>
+              <strong>Frameworks:</strong> React, Next.js, Express, Tailwind
+              CSS.
+            </li>
+            <li>
+              <strong>Infrastructure:</strong> AWS (Lambda, S3, RDS), Docker,
+              GitHub Actions.
+            </li>
+            <li>
+              <strong>Design Tools:</strong> Figma, Adobe Creative Suite, LaTeX.
+            </li>
+          </ul>
+        </div>
+
+        <div class="row">
+          <h2>Services Provided</h2>
+          <div class="timeline-item">
+            <strong>01. Custom Software Development</strong>
+            <p>
+              Tailored web and mobile applications designed from the ground up
+              to solve specific business bottlenecks.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <strong>02. Infrastructure Audit</strong>
+            <p>
+              Comprehensive review of cloud costs and security vulnerabilities,
+              followed by a roadmap for optimization.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div data-role="page" id="contact">
+      <div data-role="header" data-position="fixed" data-tap-toggle="false">
+        <h1>Inquiries</h1>
+        <div data-role="navbar">
+          <ul>
+            <li><a href="#about">Profile</a></li>
+            <li><a href="#projects">Works</a></li>
+            <li><a href="#skills">Expertise</a></li>
+            <li><a href="#contact" class="ui-btn-active">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row" style="text-align: center; padding-top: 50px">
+          <h2>Let's Converse</h2>
+          <p>
+            Whether you have a project in mind or simply wish to discuss the
+            future of the web, my inbox is open.
+          </p>
+
+          <p style="font-size: 1.5em; margin-top: 40px">
+            <a
+              href="mailto:contact@yourdomain.com"
+              style="
+                color: #000;
+                text-decoration: none;
+                border-bottom: 1px solid #000;
+              "
+            >
+              DEVELOPER@PORTFOLIO.COM
+            </a>
+          </p>
+
+          <p>+1 (555) 012 - 3456</p>
+          <p>Available for Global Remote Commissions.</p>
+        </div>
+
+        <footer>&copy; MMXXIV / DESIGNED BY HAND</footer>
+      </div>
+    </div>
+
+    <!-- TRIAL PAGE -->
+    <div data-role="page" id="trial">
+      <div class="container">
+        <div class="row">
+          <div class="timeline-item">
+            <h2>Trial Page</h2>
+            <p>
+              This is a trial page to test the navigation and layout of the
+              portfolio website. It can be used for any additional content or
+              features that may be added in the future.
+            </p>
+          </div>
+        </div>
+        <div class="row">
+         <div data-role="collapsible">
+            <h3>Collapsible Section</h3>
+            <ul data-role="listview">
+                <li>
+                    <div data-role="collapsible">
+                        <h4>The role</h4>
+                        <p>This is the role description.</p>
+                    </div>
+                </li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+            </ul>
+         </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header styling */
+.ui-header {
+    background: #007bff !important;
+    color: white !important;
+}
+
+/* Navbar links */
+.ui-navbar a {
+    background: #333 !important;
+    color: white !important;
+}
+
+/* Active tab */
+.ui-navbar .ui-btn-active {
+    background: #007bff !important;
+}
+
+/* Content text */
+p {
+    text-align: center;
+    font-size: 16px;
+}
+
+/* List items */
+.ui-listview li {
+    font-size: 18px;
+}
